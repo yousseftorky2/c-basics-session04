@@ -1,0 +1,16 @@
+D:\OneDrive\Desktop\Session task\Assignment 3\bin\Debug\net10.0\Assignment 3.exe
+D:\OneDrive\Desktop\Session task\Assignment 3\bin\Debug\net10.0\Assignment 3.deps.json
+D:\OneDrive\Desktop\Session task\Assignment 3\bin\Debug\net10.0\Assignment 3.runtimeconfig.json
+D:\OneDrive\Desktop\Session task\Assignment 3\bin\Debug\net10.0\Assignment 3.runtimeconfig.dev.json
+D:\OneDrive\Desktop\Session task\Assignment 3\bin\Debug\net10.0\Assignment 3.dll
+D:\OneDrive\Desktop\Session task\Assignment 3\bin\Debug\net10.0\Assignment 3.pdb
+D:\OneDrive\Desktop\Session task\Assignment 3\obj\Debug\net10.0\Assignment 3.GeneratedMSBuildEditorConfig.editorconfig
+D:\OneDrive\Desktop\Session task\Assignment 3\obj\Debug\net10.0\Assignment 3.AssemblyInfoInputs.cache
+D:\OneDrive\Desktop\Session task\Assignment 3\obj\Debug\net10.0\Assignment 3.AssemblyInfo.cs
+D:\OneDrive\Desktop\Session task\Assignment 3\obj\Debug\net10.0\Assignment 3.csproj.CoreCompileInputs.cache
+D:\OneDrive\Desktop\Session task\Assignment 3\obj\Debug\net10.0\Assignment 3.dll
+D:\OneDrive\Desktop\Session task\Assignment 3\obj\Debug\net10.0\refint\Assignment 3.dll
+D:\OneDrive\Desktop\Session task\Assignment 3\obj\Debug\net10.0\Assignment 3.pdb
+D:\OneDrive\Desktop\Session task\Assignment 3\obj\Debug\net10.0\Assignment 3.genruntimeconfig.cache
+D:\OneDrive\Desktop\Session task\Assignment 3\obj\Debug\net10.0\ref\Assignment 3.dll
+D:\OneDrive\Desktop\Session task\Assignment 3\obj\Debug\net10.0\Assignme.B01EBD87.Up2Date
